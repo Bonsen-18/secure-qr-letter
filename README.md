@@ -1,4 +1,5 @@
 # 密语邮简：完全静态的二维码加密信件
+https://bonsen-18.github.io/secure-qr-letter/
 
 ## 功能
 
